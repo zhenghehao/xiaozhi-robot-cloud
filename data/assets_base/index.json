@@ -1,0 +1,97 @@
+{
+    "version": 1,
+    "srmodels": "srmodels.bin",
+    "text_font": "font_noto_sans_common_16_4.bin",
+    "text_font_meta": {
+        "charset": "common",
+        "size": 16,
+        "bpp": 4,
+        "bundle": "noto-v1"
+    },
+    "emoji_collection": [
+        {
+            "name": "confident",
+            "file": "avatar_speak.gif"
+        },
+        {
+            "name": "kissy",
+            "file": "avatar_speak.gif"
+        },
+        {
+            "name": "embarrassed",
+            "file": "avatar_speak.gif"
+        },
+        {
+            "name": "confused",
+            "file": "avatar_idle.png"
+        },
+        {
+            "name": "silly",
+            "file": "avatar_speak.gif"
+        },
+        {
+            "name": "angry",
+            "file": "avatar_speak.gif"
+        },
+        {
+            "name": "cool",
+            "file": "avatar_speak.gif"
+        },
+        {
+            "name": "loving",
+            "file": "avatar_speak.gif"
+        },
+        {
+            "name": "funny",
+            "file": "avatar_speak.gif"
+        },
+        {
+            "name": "delicious",
+            "file": "avatar_speak.gif"
+        },
+        {
+            "name": "surprised",
+            "file": "avatar_speak.gif"
+        },
+        {
+            "name": "happy",
+            "file": "avatar_speak.gif"
+        },
+        {
+            "name": "relaxed",
+            "file": "avatar_idle.png"
+        },
+        {
+            "name": "sad",
+            "file": "avatar_speak.gif"
+        },
+        {
+            "name": "laughing",
+            "file": "avatar_speak.gif"
+        },
+        {
+            "name": "sleepy",
+            "file": "avatar_idle.png"
+        },
+        {
+            "name": "winking",
+            "file": "avatar_speak.gif"
+        },
+        {
+            "name": "thinking",
+            "file": "avatar_idle.png"
+        },
+        {
+            "name": "neutral",
+            "file": "avatar_idle.png"
+        },
+        {
+            "name": "shocked",
+            "file": "avatar_speak.gif"
+        },
+        {
+            "name": "crying",
+            "file": "avatar_speak.gif"
+        }
+    ]
+}

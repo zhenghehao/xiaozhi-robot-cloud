@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: xiaozhi-robot
+    runtime: docker
+    region: singapore
+    plan: free
+    healthCheckPath: /xiaozhi/ota/
+    envVars:
+      - key: PORT
+        value: 8080
+      - key: DEEPSEEK_KEY
+        sync: false
+      - key: FISH_KEY
+        sync: false
+      - key: MINIMAX_KEY
+        sync: false
+      - key: MINIMAX_GROUP_ID
+        sync: false
+      - key: GROQ_KEY
+        sync: false
+      - key: ACCESS_PASSWORD
+        value: b80c237b
