@@ -19,4 +19,4 @@ services:
       - key: GROQ_KEY
         sync: false
       - key: ACCESS_PASSWORD
-        value: b80c237b
+        sync: false
